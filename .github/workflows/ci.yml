@@ -65,6 +65,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      # The api installs the root package from disk, and that package builds
+      # itself on install, so its own tools have to be there first.
+      - run: npm ci
+        working-directory: .
       - run: npm install
       - name: typecheck
         run: npm run check
