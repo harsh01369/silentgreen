@@ -215,9 +215,9 @@ cases (a transposed figure, a date written day-first, a quotation repunctuated, 
 opens a sentence, a currency named as a code, an amount within a rounding of the real one, a
 figure spaced the European way, a quotation altered inside German quote marks),
 so 1.000 means the engine behaves the way its author meant and nothing stronger. It becomes
-evidence when real, third-party batches replace the fixtures. That swap is tracked as the
-first item in [SYSTEM-PLAN.md](SYSTEM-PLAN.md), and until it happens the honest reading of
-this table is "no known false positive", not "no false positives".
+evidence when real, third-party batches replace the fixtures. That swap is the next step,
+and until it happens the honest reading of this table is "no known false positive", not
+"no false positives".
 
 ---
 
