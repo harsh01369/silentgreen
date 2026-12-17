@@ -497,7 +497,7 @@ becomes `npx silentgreen`.
 
 ```bash
 npm install
-npm test          # 167 tests
+npm test          # 288 tests
 npm run check     # tsc --noEmit
 npx tsx src/cli.ts demo
 ```
